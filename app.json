@@ -1,0 +1,45 @@
+{
+  "expo": {
+    "name": "GestaoZe",
+    "slug": "gestaozesystem",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#FFEB3B"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.gestaozesystem.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#FFEB3B"
+      },
+      "package": "com.gestaozesystem.app"
+    },
+    "web": {
+      "favicon": "./assets/logo.png",
+      "name": "GestaoZe - Sistema de Estoque",
+      "shortName": "GestaoZe",
+      "description": "Sistema completo de gestão de estoque com IA",
+      "themeColor": "#FFEB3B",
+      "backgroundColor": "#ffffff"
+    },
+    "plugins": [
+      "expo-font"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ee442685-3da0-48a3-ae1d-79153d207e4f"
+      }
+    }
+  }
+}
